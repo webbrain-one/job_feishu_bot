@@ -1,3 +1,5 @@
+
+
 # 一、项目介绍
 
 项目应用场景为每天在飞书群中关注24h内更新的校招职位，辅助及时关注新开放的校招职位，提高投递效率。同时，在飞书群中推送未来24h内截止投递的公司，提醒及时投递。
@@ -28,7 +30,7 @@ pip install -r requirements.txt
 ```test
 ├── configs
 │   ├── config.py
-│   └── config_sampe.py
+│   └── config_sample.py
 ├── daily_job_notifier.py
 ├── daily_logs
 ├── daily_run.sh
